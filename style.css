@@ -1,0 +1,63 @@
+/* إعدادات الخطوط والـ Reset العام */
+*, *::before, *::after { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body { 
+    background: #070b14; 
+    font-family: 'Rajdhani', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* تنسيقات حقول الإدخال */
+input::placeholder { 
+    color: #334155; 
+}
+
+input:-webkit-autofill { 
+    -webkit-box-shadow: 0 0 0 30px #0f172a inset !important; 
+    -webkit-text-fill-color: #f1f5f9 !important; 
+}
+
+/* تخصيص شريط التمرير (Scrollbar) */
+::-webkit-scrollbar { 
+    width: 6px; 
+}
+
+::-webkit-scrollbar-track { 
+    background: #0f172a; 
+}
+
+::-webkit-scrollbar-thumb { 
+    background: #1e293b; 
+    border-radius: 3px; 
+}
+
+/* الأنيميشن والحركات المستخدمة في الواجهات */
+@keyframes fadeIn { 
+    from { opacity: 0; } 
+    to { opacity: 1; } 
+}
+
+@keyframes fadeUp { 
+    from { opacity: 0; transform: translateY(16px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+@keyframes scaleIn { 
+    from { opacity: 0; transform: scale(0.94); } 
+    to { opacity: 1; transform: scale(1); } 
+}
+
+@keyframes slideIn { 
+    from { opacity: 0; transform: translateX(20px); } 
+    to { opacity: 1; transform: translateX(0); } 
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(16,185,129,0.6); }
+    70% { box-shadow: 0 0 0 8px rgba(16,185,129,0); }
+    100% { box-shadow: 0 0 0 0 rgba(16,185,129,0); }
+}
